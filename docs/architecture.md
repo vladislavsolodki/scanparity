@@ -57,7 +57,7 @@ One rule may identify at most one finding per cell. Duplicates are AMBIGUOUS. A 
 
 Read the observations in A, B, C, D order. A and B use original code, C and D candidate code. A and C use original analysis. A uniform matrix is UNCHANGED. A row-only or column-only change is SOURCE_ASSOCIATED or ANALYSIS_ASSOCIATED. If the endpoints differ and both intermediate cells have the final state, either intervention suffices, giving MULTIPLE_EXPLANATIONS. Remaining binary patterns are JOINT_INTERACTION, including a change confined to a cross-run. Identity conflicts, lost scope, contradictory trials and missing observations produce IDENTITY_CHANGED, SCOPE_CHANGED, UNSTABLE or INCONCLUSIVE. Tests enumerate all 16 binary patterns.
 
-If any cell has multiple candidates for a tracked rule, none of those candidates becomes a reference for the other cells. Populated cells for that lineage are marked ambiguous, and empty cells stay unmatched. Neither a reviewed pair nor an exception can turn that ambiguity into eligibility. ScanParity 1.0.0 supports one lineage per tracked rule.
+If any cell has multiple candidates for a tracked rule, none of those candidates becomes a reference for the other cells. Populated cells for that lineage are marked ambiguous, and empty cells stay unmatched. Neither a reviewed pair nor an exception can turn that ambiguity into eligibility. ScanParity 1.0.1 supports one lineage per tracked rule.
 
 ## Investigation planning
 

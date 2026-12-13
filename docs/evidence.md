@@ -1,6 +1,6 @@
 # Obligations and evidence
 
-ScanParity 1.0.0 uses policy format `1`, receipt format `1` and the closure record schema `scanparity/1`. These identifiers describe the data formats independently of the package version.
+ScanParity 1.0.1 uses policy format `1`, receipt format `1` and the closure record schema `scanparity/1`. These identifiers describe the data formats independently of the package version.
 
 ## Authority
 

@@ -44,13 +44,15 @@ def check_release_text():
         if set(re.findall(pattern, Path(name).read_text(), re.MULTILINE)) != {VERSION}:
             raise ValueError(f"Expected ScanParity {VERSION} in {name}")
     for path in [Path(README), *Path("docs").glob("*.md")]:
+        historical_note = re.fullmatch(r"release-notes-(\d+\.\d+\.\d+)", path.stem)
+        expected_version = historical_note[1] if historical_note else VERSION
         text = path.read_text()
         releases = re.findall(r"\bScanParity v?(\d+(?:\.\d+)+(?:-[\w.-]+)?)", text)
-        if set(releases) - {VERSION}:
+        if set(releases) - {expected_version}:
             raise ValueError(f"Unexpected ScanParity version in {path}")
         refs = re.findall(r"/scanparity/blob/([^/]+)/", text)
-        if set(refs) - {"v" + VERSION}:
-            raise ValueError(f"Expected release links to v{VERSION} in {path}")
+        if set(refs) - {"v" + expected_version}:
+            raise ValueError(f"Expected release links to v{expected_version} in {path}")
 
 
 def manifest():

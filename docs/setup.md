@@ -1,6 +1,6 @@
 # Native engine setup
 
-ScanParity 1.0.0 targets Linux x86-64 with glibc 2.34 or newer. Use Node.js 26.14.0 or newer within major 26, Git at `/usr/bin/git`, coreutils in `/usr/bin` and system CA certificates for HTTPS downloads. Use an ordinary local Git clone with complete objects. Scanner paths must be executable on the host filesystem. Hosted runners must allow native execution in the selected directory.
+ScanParity 1.0.1 targets Linux x86-64 with glibc 2.34 or newer. Use Node.js 26.14.0 or newer within major 26, Git at `/usr/bin/git`, coreutils in `/usr/bin` and system CA certificates for HTTPS downloads. Use an ordinary local Git clone with complete objects. Scanner paths must be executable on the host filesystem. Hosted runners must allow native execution in the selected directory.
 
 ## Explicit provisioning
 

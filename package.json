@@ -1,6 +1,6 @@
 {
   "name": "scanparity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Evidence-backed security finding attribution through controlled differential analysis. Distinguish source changes from scanner changes, verify closure obligations, and preserve reproducible security evidence.",
   "homepage": "https://github.com/vladislavsolodki/scanparity#readme",
   "bugs": {

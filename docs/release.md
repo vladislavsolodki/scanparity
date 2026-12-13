@@ -2,16 +2,15 @@
 
 ## Check the archive
 
-Use npm to download the published 1.0.0 package into a new directory. Confirm its expected digest through a trusted channel. The [GitHub release](https://github.com/vladislavsolodki/scanparity/releases/tag/v1.0.0) points to the tagged source tree and also provides GitHub-generated source archives.
+Download the package archive, `source.json` and `SHA256SUMS` from the [GitHub release](https://github.com/vladislavsolodki/scanparity/releases/tag/v1.0.1) into a new directory. Confirm the expected digest through a trusted channel, then run the following in that directory.
 
 ```bash
-npm pack --ignore-scripts scanparity@1.0.0
-printf '%s\n' 'dd9d9221b9e0614c703cc33a2b0f52b0e8ff4e08169995c6bbf8a7409f52d9de  scanparity-1.0.0.tgz' | sha256sum --check
+sha256sum --check SHA256SUMS
 ```
 
-The npm archive must report `OK`. GitHub's generated source archives contain the repository tree. The npm tarball contains the compiled distribution and its installation files.
+Both entries must report `OK`. The source manifest records the paths, modes and SHA-256 digests of the tagged source files. GitHub's generated source archives contain the repository tree. The npm tarball contains the compiled distribution and its installation files.
 
-If the GitHub release includes a separate npm tarball, `source.json` and `SHA256SUMS`, place all three in the same directory and run `sha256sum --check SHA256SUMS`. Both entries must report `OK`. The source manifest records the paths, modes and SHA-256 digests of the tagged source files.
+If you install from npm, you can independently download the same version with `npm pack --ignore-scripts scanparity@1.0.1` in a separate directory and compare its SHA-256 with the entry for `scanparity-1.0.1.tgz`.
 
 To install the checked archive in an npm project, set `ARCHIVE` to its absolute path and run `npm install --ignore-scripts "$ARCHIVE"`. Continue with [engine setup](setup.md) and the [quickstart](../README.md#quickstart).
 

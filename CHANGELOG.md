@@ -1,5 +1,10 @@
 # Changes
 
+## 1.0.1 · 2026-12-13
+
+- Update installation and archive verification instructions for published releases.
+- Point the README at the matching release and keep earlier release notes linked to their own tags.
+
 ## 1.0.0 · prepared 2026-12-12
 
 - Controlled four-cell Semgrep OSS comparisons over committed TypeScript sources.
