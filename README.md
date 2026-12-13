@@ -10,8 +10,6 @@
 
 ScanParity 1.0.0 is a command-line tool and TypeScript library for teams reviewing Semgrep findings. Give it two Git commits, two rule sets and a review policy. It explains which changes affected detection and saves a JSON record you can replay.
 
-_Live badges populate after publication and the first hosted runs._
-
 ## The engineering problem
 
 A finding vanishes after a pull request. The source changed, but so did the analysis rules. Which change explains the result? ScanParity runs the two missing comparisons, checks coverage of the required files and rules, and records what still needs human review. Scanner silence alone cannot establish a fix.
@@ -35,16 +33,10 @@ Linux x86-64 with glibc 2.34+, Node.js 26.14.0 or later within 26.x, Git at `/us
 
 ## Installation
 
-**1. Install ScanParity.** Use a clean npm project outside the repository you plan to analyze. After publication, install the pinned version from npm.
+**1. Install ScanParity.** Use a clean npm project outside the repository you plan to analyze. Install the pinned version from npm.
 
 ```bash
 npm install scanparity@1.0.0
-```
-
-Before publication, set `ARCHIVE` to the absolute path of the [verified tarball](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/docs/release.md#check-the-archive) and install it directly.
-
-```bash
-npm install --ignore-scripts "$ARCHIVE"
 ```
 
 **2. Provision Semgrep.** This explicit download checks the upstream wheel and native files. Use a new directory in a trusted location. npm installation never downloads a scanner. See [setup](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/docs/setup.md) for existing installations, the historical build and licenses.

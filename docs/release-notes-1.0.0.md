@@ -10,4 +10,4 @@ ScanParity compares two Git revisions under two pinned Semgrep environments. The
 
 Use Linux x86-64, Node 26.14+ within major 26, Git and a separately provisioned Semgrep CE 1.189.0 or 1.173.0 engine. The scope is a bounded TypeScript inventory, one lineage per tracked rule and serial execution. Scanner silence cannot prove a fix.
 
-See the [quickstart](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/README.md), [native setup](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/docs/setup.md) and [measured cases](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/docs/results.md). Check the attached npm archive and source manifest against `SHA256SUMS`. ScanParity is licensed under Apache-2.0.
+Install `scanparity@1.0.0` from npm and provision an approved engine. ScanParity is licensed under Apache-2.0. [npm package](https://www.npmjs.com/package/scanparity) · [Quickstart](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/README.md#quickstart) · [Engine setup](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/docs/setup.md) · [Measured cases](https://github.com/vladislavsolodki/scanparity/blob/v1.0.0/docs/results.md)
