@@ -1,0 +1,44 @@
+# Verify a release or build from source
+
+## Check the archive
+
+Use the [releases page](https://github.com/vladislavsolodki/scanparity/releases) for published versions. For 1.0.0, put `scanparity-1.0.0.tgz`, `source.json` and `SHA256SUMS` from the same release in a new directory. Confirm the expected digest through a trusted channel. Run the following in that directory.
+
+```bash
+sha256sum --check SHA256SUMS
+```
+
+Both entries must report `OK`. The tarball is the npm package. The manifest lists the paths, modes and SHA-256 digests of the source inputs. A checksum detects changes in transit. The release channel establishes who supplied it.
+
+To install the checked archive in an npm project, set `ARCHIVE` to its absolute path and run `npm install --ignore-scripts "$ARCHIVE"`. Continue with [engine setup](setup.md) and the [quickstart](../README.md#quickstart).
+
+## Build and test
+
+For contributors, use a reviewed checkout and the [supported platform](setup.md). Use Node.js 26.15.0 and pnpm 12.29.0 to reproduce the project checks. The [package manifest](../package.json) and lockfile pin the compiler, test tools and dependencies. The following commands explicitly download two checksum-pinned wheels into fresh directories. If you already have both approved engines, set the two variables to their paths and skip the downloads.
+
+```bash
+pnpm install --frozen-lockfile --ignore-scripts --strict-peer-dependencies
+mkdir -p .engine
+python3 scripts/semgrep.py --extract-approved-wheel .engine/current
+python3 scripts/semgrep.py --version 1.173.0 --extract-approved-wheel .engine/historical
+export SEMGREP_BIN="$PWD/.engine/current/semgrep-core"
+export SEMGREP_HISTORICAL="$PWD/.engine/historical/semgrep-core"
+python3 scripts/test_semgrep.py
+pnpm verify
+node scripts/review.mjs
+node scripts/check-engines.mjs --check
+```
+
+The checks cover formatting, strict compilation, lint, complexity, coverage, dependency advisories, actual scans and CLI trust boundaries. The last command also replays the saved investigator proposal against fresh observations. No AI account is required. See [evaluation](evaluation.md) to reproduce the benchmark.
+
+## Test the distributable
+
+Use npm 12.2.3 to reproduce the release build. [Verify](../.github/workflows/verify.yml) runs the same package checks with the npm version bundled with Node.js 26.15.0.
+
+```bash
+python3 scripts/release.py ci --extract-approved-wheels
+```
+
+The check compares the documentation, changelog, install command and release links with the version in `package.json`. It builds the package twice, compares the archives byte for byte, checks their contents and installs the result into a temporary npm consumer. The explicit flag lets that consumer use the packaged helper to provision both engines again. The consumer compiles the TypeScript examples, runs the CLI and checks replay and changed inputs. No registry publication takes place.
+
+Release maintainers additionally check the [quality gate](../scripts/sonar.py) against the exact source manifest. Contributors can build and run the test suite without access to any private service.

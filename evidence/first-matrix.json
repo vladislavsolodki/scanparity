@@ -1,0 +1,102 @@
+{
+  "A": {
+    "sha256": "28c608910c03cb40337f2be3098e44167b14d4080804efc6495a7100b3bdac7d",
+    "scanner": "1.173.0",
+    "paths": {
+      "scanned": [
+        "src/before.ts",
+        "src/markers.ts"
+      ]
+    },
+    "rules": [
+      "source",
+      "analysis",
+      "joint",
+      "multiple",
+      "stable",
+      "rename"
+    ],
+    "findings": [
+      "rename",
+      "source",
+      "analysis",
+      "joint",
+      "multiple",
+      "stable"
+    ],
+    "errors": []
+  },
+  "B": {
+    "sha256": "ced687263d0c32e3b2ed06ac588cbfaea542c07ad0d779e99c766c89e7df258f",
+    "scanner": "1.173.0",
+    "paths": {
+      "scanned": [
+        "src/before.ts",
+        "src/markers.ts"
+      ]
+    },
+    "rules": [
+      "source",
+      "analysis",
+      "joint",
+      "multiple",
+      "stable",
+      "rename"
+    ],
+    "findings": [
+      "rename",
+      "source",
+      "joint",
+      "stable"
+    ],
+    "errors": []
+  },
+  "C": {
+    "sha256": "efbe06319968529efc2efbe28bf626972b460ec60bea84464b6a09da13fbaabc",
+    "scanner": "1.173.0",
+    "paths": {
+      "scanned": [
+        "src/after.ts",
+        "src/markers.ts"
+      ]
+    },
+    "rules": [
+      "source",
+      "analysis",
+      "joint",
+      "multiple",
+      "stable",
+      "rename"
+    ],
+    "findings": [
+      "rename",
+      "analysis",
+      "joint",
+      "stable"
+    ],
+    "errors": []
+  },
+  "D": {
+    "sha256": "0a854fdb0e56c5dd7e6fef22f92d46e5e6aa2b1818b1d009c17ed982a317ad5c",
+    "scanner": "1.173.0",
+    "paths": {
+      "scanned": [
+        "src/after.ts",
+        "src/markers.ts"
+      ]
+    },
+    "rules": [
+      "source",
+      "analysis",
+      "joint",
+      "multiple",
+      "stable",
+      "rename"
+    ],
+    "findings": [
+      "rename",
+      "stable"
+    ],
+    "errors": []
+  }
+}

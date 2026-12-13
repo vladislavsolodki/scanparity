@@ -1,0 +1,1515 @@
+{
+  "mode": "recorded proposal with fresh scanner runs",
+  "proposalSource": "497c28e8ce27c6a167a918fde77cf25447b59f1eaa52a7c07cb395f5fe98ac6d",
+  "before": {
+    "schema": "scanparity/1",
+    "at": "2026-12-12T21:50:32.090Z",
+    "inputs": {
+      "base": {
+        "repository": "synthetic",
+        "commit": "d6acb2f942cd90bd0ebd7bb213241afbb0b69361",
+        "files": [
+          {
+            "path": "src/before.ts",
+            "mode": "100644",
+            "oid": "d08fc46c1c540c712055aa93f92eb36219288b64",
+            "bytes": 10,
+            "hash": "a9aee89232caecab8cf67ac94089e1ccb4692776767b3dc9345a209fd7daeac4"
+          },
+          {
+            "path": "src/markers.ts",
+            "mode": "100644",
+            "oid": "6ec145df845ba7850ed3e6f74f6c3a5c9eca92aa",
+            "bytes": 74,
+            "hash": "57e7590974257e6602787833d15e61164b32fbd72bb89e2612526c71fd5a8f91"
+          }
+        ],
+        "excluded": [],
+        "fingerprint": "4e715b7ea81d34b70eca8b8ac73886aedfc949d07a1628a5b39b3fc07f847fa3"
+      },
+      "head": {
+        "repository": "synthetic",
+        "commit": "f09fa5d5134bf6b53a06efc65a06ceb8419b4212",
+        "files": [
+          {
+            "path": "src/after.ts",
+            "mode": "100644",
+            "oid": "d08fc46c1c540c712055aa93f92eb36219288b64",
+            "bytes": 10,
+            "hash": "a9aee89232caecab8cf67ac94089e1ccb4692776767b3dc9345a209fd7daeac4"
+          },
+          {
+            "path": "src/markers.ts",
+            "mode": "100644",
+            "oid": "9307a0d1f3dc22df78460b15a1529ad2d5fe2974",
+            "bytes": 50,
+            "hash": "1462783c9b43a6fa63c0d5cdb9fb46cbe992729a554ba47e098c8d6ce73f638a"
+          }
+        ],
+        "excluded": [],
+        "fingerprint": "749d1bfdc8dde46ea25b8ab9df99a53eb8083e520353c83452a899dc0703b34c"
+      },
+      "original": {
+        "adapter": "semgrep-oss/1",
+        "version": "1.189.0",
+        "runtime": "88df9405561fd96e7fd85b5c2e603aeacee2ae977d5f7ae7154237adfcc1186b",
+        "rules": "3cd3beb686b0c3a7ce6acd4412a62c2633e2bda85a68483d1fabcdfcb8018822",
+        "ids": [
+          "source",
+          "analysis",
+          "joint",
+          "multiple",
+          "stable",
+          "rename"
+        ],
+        "metadata": [
+          {
+            "id": "source",
+            "severity": "INFO",
+            "content": "8a15e4502d461450d836feac5d1b90a94e0768c5ca22c35a94a79cb0564c4301"
+          },
+          {
+            "id": "analysis",
+            "severity": "INFO",
+            "content": "5108c774146b27227e7db613a1ad83428540b327d7c863d6a2e1d6ccc0e0b768"
+          },
+          {
+            "id": "joint",
+            "severity": "INFO",
+            "content": "c5be5d67e0d0667c0ed25730c7cd05f4e612251638f3d9d3c34fc3de49705788"
+          },
+          {
+            "id": "multiple",
+            "severity": "INFO",
+            "content": "ef3b8c6d39807aa692436b10da00809e0f5a5be5a71dca69bbdb1c4c11efe227"
+          },
+          {
+            "id": "stable",
+            "severity": "INFO",
+            "content": "04dccd3d31aaf7ae85b56ff05907590b47b8a924dc01e55aba9b807a48ce9af7"
+          },
+          {
+            "id": "rename",
+            "severity": "INFO",
+            "content": "d40614021bee6487c87bf0c2b963ef757c2de519adce8d34c779d801b96ecc12"
+          }
+        ],
+        "arguments": [
+          "scan",
+          "--experimental",
+          "--oss-only",
+          "--json",
+          "--strict",
+          "--time",
+          "--quiet",
+          "--no-rewrite-rule-ids",
+          "--disable-version-check",
+          "--metrics=off",
+          "--no-git-ignore",
+          "--disable-nosem",
+          "--jobs=1",
+          "--timeout=5",
+          "--max-memory=768",
+          "--max-target-bytes=1000000",
+          "--config=../rules.json",
+          "."
+        ],
+        "language": "typescript",
+        "ignore": "none",
+        "network": "local-rules-no-metrics"
+      },
+      "candidate": {
+        "adapter": "semgrep-oss/1",
+        "version": "1.189.0",
+        "runtime": "88df9405561fd96e7fd85b5c2e603aeacee2ae977d5f7ae7154237adfcc1186b",
+        "rules": "8d083a92b56f226bc5fc9c097c635ce6a943aa31936887a4125d0007e01c61b4",
+        "ids": [
+          "source",
+          "analysis",
+          "joint",
+          "multiple",
+          "stable",
+          "rename"
+        ],
+        "metadata": [
+          {
+            "id": "source",
+            "severity": "INFO",
+            "content": "8a15e4502d461450d836feac5d1b90a94e0768c5ca22c35a94a79cb0564c4301"
+          },
+          {
+            "id": "analysis",
+            "severity": "INFO",
+            "content": "35645508243519abded7ab6e6dca1f8f72b18c27e670d9cdf8d7fea3fd11798c"
+          },
+          {
+            "id": "joint",
+            "severity": "INFO",
+            "content": "7dc3efdc2e7967b158c4be97ca635c139d37eb6cc07039bd6384ad7761d645c9"
+          },
+          {
+            "id": "multiple",
+            "severity": "INFO",
+            "content": "69f2fac1b6bfd01f32468721bab7f3e9f899dbb99172ae3361906ce29c97cc1d"
+          },
+          {
+            "id": "stable",
+            "severity": "INFO",
+            "content": "04dccd3d31aaf7ae85b56ff05907590b47b8a924dc01e55aba9b807a48ce9af7"
+          },
+          {
+            "id": "rename",
+            "severity": "INFO",
+            "content": "d40614021bee6487c87bf0c2b963ef757c2de519adce8d34c779d801b96ecc12"
+          }
+        ],
+        "arguments": [
+          "scan",
+          "--experimental",
+          "--oss-only",
+          "--json",
+          "--strict",
+          "--time",
+          "--quiet",
+          "--no-rewrite-rule-ids",
+          "--disable-version-check",
+          "--metrics=off",
+          "--no-git-ignore",
+          "--disable-nosem",
+          "--jobs=1",
+          "--timeout=5",
+          "--max-memory=768",
+          "--max-target-bytes=1000000",
+          "--config=../rules.json",
+          "."
+        ],
+        "language": "typescript",
+        "ignore": "none",
+        "network": "local-rules-no-metrics"
+      },
+      "policy": {
+        "version": 1,
+        "repository": "synthetic",
+        "scope": "src",
+        "exclude": [],
+        "scanner": "semgrep-oss",
+        "versions": [
+          "1.189.0",
+          "1.173.0"
+        ],
+        "original": "3cd3beb686b0c3a7ce6acd4412a62c2633e2bda85a68483d1fabcdfcb8018822",
+        "candidate": "8d083a92b56f226bc5fc9c097c635ce6a943aa31936887a4125d0007e01c61b4",
+        "required": [
+          "source",
+          "analysis",
+          "multiple",
+          "joint",
+          "stable",
+          "rename"
+        ],
+        "track": [
+          "source",
+          "analysis",
+          "multiple",
+          "joint",
+          "stable",
+          "rename"
+        ],
+        "migrations": [],
+        "correspondence": [],
+        "exceptions": [],
+        "completeness": "all-files-and-rules",
+        "source": "committed",
+        "budget": {
+          "executions": 2,
+          "milliseconds": 40000,
+          "repeats": 1
+        }
+      }
+    },
+    "matrix": {
+      "A": [
+        {
+          "source": "49b6bd542b07bcc6abad7d41ab44916fb44691ae5511cfd2152090f2991ea736",
+          "environment": "16b3b76c559440d3633db4cfc1b6f11baf262cef7b64740393ad14cf0af9930b",
+          "execution": "0dd6e046-d046-4023-8236-960acbb7deef",
+          "durationMs": 62,
+          "scannerMs": 59,
+          "code": 0,
+          "report": "6ecd21df4b4b1eae817d7c623f02c07814d3a9275696dea53ebedbc3ad46120c",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "diagnostics": [],
+          "status": "COMPLETE",
+          "rules": [
+            "analysis",
+            "joint",
+            "multiple",
+            "rename",
+            "source",
+            "stable"
+          ],
+          "scanned": [
+            "src/before.ts",
+            "src/markers.ts"
+          ],
+          "skipped": [],
+          "findings": [
+            {
+              "rule": "source",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "1b2e4e20ffd4599e56a8d5c8976e42e39341d7fa3178625e42f1709957641ca5",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "joint",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 3,
+                "col": 20,
+                "offset": 41
+              },
+              "end": {
+                "line": 3,
+                "col": 27,
+                "offset": 48
+              },
+              "anchor": "379097ffccabf5773f271b2abc8cd2ffd4d1d4404b2e9f70744c65563d632eee",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "analysis",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 2,
+                "col": 1,
+                "offset": 10
+              },
+              "end": {
+                "line": 2,
+                "col": 11,
+                "offset": 20
+              },
+              "anchor": "58e4f769e9ff03cc22c075e78ef9d52b123b0de4cf9725eb3771c88e3b80aa84",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "rename",
+              "path": "src/before.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "e7fbd91753d697d02ababaa8862b6879d2b53a24b34387d2d32c65ab4584376f",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "stable",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 5,
+                "col": 1,
+                "offset": 64
+              },
+              "end": {
+                "line": 5,
+                "col": 9,
+                "offset": 72
+              },
+              "anchor": "a65054c5addeefe97e5158758401e0acc598815f5eb4a4e266d512e2de7ee9eb",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "multiple",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 4,
+                "col": 1,
+                "offset": 52
+              },
+              "end": {
+                "line": 4,
+                "col": 11,
+                "offset": 62
+              },
+              "anchor": "a35a04eb66f0a2f2bfb3ac789880ceb0e380b4ca4e8f2a6d8f936d4fb8f99350",
+              "native": null,
+              "suppressed": false
+            }
+          ]
+        }
+      ],
+      "B": [
+        {
+          "source": "49b6bd542b07bcc6abad7d41ab44916fb44691ae5511cfd2152090f2991ea736",
+          "environment": "cbb95c8eed4f72859a4bbf802bba89e1374b40a107d9a5b8ae7781451fc4f7a4",
+          "execution": "2b35af53-71e4-462d-90c0-1ca738860a7b",
+          "durationMs": 0,
+          "scannerMs": 0,
+          "code": null,
+          "report": null,
+          "stderr": null,
+          "diagnostics": [
+            "BUDGET"
+          ],
+          "status": "UNAVAILABLE",
+          "rules": [],
+          "scanned": [],
+          "skipped": [],
+          "findings": []
+        }
+      ],
+      "C": [
+        {
+          "source": "f463894c61fa2490478676e56f1fac7c59a7d3a71d5e6f19ddd28cb1894d6f6e",
+          "environment": "16b3b76c559440d3633db4cfc1b6f11baf262cef7b64740393ad14cf0af9930b",
+          "execution": "5bae0909-ae8f-4db6-96cb-eb34e98940d5",
+          "durationMs": 0,
+          "scannerMs": 0,
+          "code": null,
+          "report": null,
+          "stderr": null,
+          "diagnostics": [
+            "BUDGET"
+          ],
+          "status": "UNAVAILABLE",
+          "rules": [],
+          "scanned": [],
+          "skipped": [],
+          "findings": []
+        }
+      ],
+      "D": [
+        {
+          "source": "f463894c61fa2490478676e56f1fac7c59a7d3a71d5e6f19ddd28cb1894d6f6e",
+          "environment": "cbb95c8eed4f72859a4bbf802bba89e1374b40a107d9a5b8ae7781451fc4f7a4",
+          "execution": "fc6c167b-c5c0-4a5e-b47e-67c3be7799c2",
+          "durationMs": 62,
+          "scannerMs": 60,
+          "code": 0,
+          "report": "96ad7e4e11b60e3f02af1c2ab503723d30042d1a618852aa23837df17c79fc50",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "diagnostics": [],
+          "status": "COMPLETE",
+          "rules": [
+            "analysis",
+            "joint",
+            "multiple",
+            "rename",
+            "source",
+            "stable"
+          ],
+          "scanned": [
+            "src/after.ts",
+            "src/markers.ts"
+          ],
+          "skipped": [],
+          "findings": [
+            {
+              "rule": "stable",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 3,
+                "col": 1,
+                "offset": 40
+              },
+              "end": {
+                "line": 3,
+                "col": 9,
+                "offset": 48
+              },
+              "anchor": "a65054c5addeefe97e5158758401e0acc598815f5eb4a4e266d512e2de7ee9eb",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "rename",
+              "path": "src/after.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "e7fbd91753d697d02ababaa8862b6879d2b53a24b34387d2d32c65ab4584376f",
+              "native": null,
+              "suppressed": false
+            }
+          ]
+        }
+      ]
+    },
+    "receipt": null,
+    "decision": {
+      "complete": false,
+      "stability": "CONSISTENT",
+      "regression": "NOT_REQUIRED",
+      "results": [
+        {
+          "rule": "source",
+          "observations": [
+            "PRESENT",
+            "UNKNOWN",
+            "UNKNOWN",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "UNMATCHED"
+          ],
+          "attribution": "INCONCLUSIVE",
+          "missing": [
+            "B",
+            "C"
+          ],
+          "alternatives": [],
+          "findings": [
+            [
+              "0bb7fced5c734fbc5cec1f6039ce20f76c0d5476f7348445018dd0089c406e02"
+            ],
+            [],
+            [],
+            []
+          ],
+          "recommendation": "INSUFFICIENT_EVIDENCE",
+          "exception": null
+        },
+        {
+          "rule": "analysis",
+          "observations": [
+            "PRESENT",
+            "UNKNOWN",
+            "UNKNOWN",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "UNMATCHED"
+          ],
+          "attribution": "INCONCLUSIVE",
+          "missing": [
+            "B",
+            "C"
+          ],
+          "alternatives": [],
+          "findings": [
+            [
+              "9d8740bc358a3c3da659340b05bfa2efe3dcd7619d3fb633724c6ee12a0cac43"
+            ],
+            [],
+            [],
+            []
+          ],
+          "recommendation": "INSUFFICIENT_EVIDENCE",
+          "exception": null
+        },
+        {
+          "rule": "multiple",
+          "observations": [
+            "PRESENT",
+            "UNKNOWN",
+            "UNKNOWN",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "UNMATCHED"
+          ],
+          "attribution": "INCONCLUSIVE",
+          "missing": [
+            "B",
+            "C"
+          ],
+          "alternatives": [],
+          "findings": [
+            [
+              "d3c988d148d84c4bf866cb522907a36f3347e16b6eb5af6383e702513132d90a"
+            ],
+            [],
+            [],
+            []
+          ],
+          "recommendation": "INSUFFICIENT_EVIDENCE",
+          "exception": null
+        },
+        {
+          "rule": "joint",
+          "observations": [
+            "PRESENT",
+            "UNKNOWN",
+            "UNKNOWN",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "UNMATCHED"
+          ],
+          "attribution": "INCONCLUSIVE",
+          "missing": [
+            "B",
+            "C"
+          ],
+          "alternatives": [],
+          "findings": [
+            [
+              "13f4ae352b603c38a19a94250c6659f9722bc9ef0c0357f40bf2c81d65851a82"
+            ],
+            [],
+            [],
+            []
+          ],
+          "recommendation": "INSUFFICIENT_EVIDENCE",
+          "exception": null
+        },
+        {
+          "rule": "stable",
+          "observations": [
+            "PRESENT",
+            "UNKNOWN",
+            "UNKNOWN",
+            "PRESENT"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "SUPPORTED_EQUIVALENCE"
+          ],
+          "attribution": "INCONCLUSIVE",
+          "missing": [
+            "B",
+            "C"
+          ],
+          "alternatives": [],
+          "findings": [
+            [
+              "bf06566c220660b162aff76b276347d8abe77748e96bcf485c5ffb61cbb4d4b7"
+            ],
+            [],
+            [],
+            [
+              "523921f4d6fb4d495d619a7c7e7d82ceb7d7c64c795315ad25670dade18fc37e"
+            ]
+          ],
+          "recommendation": "INSUFFICIENT_EVIDENCE",
+          "exception": null
+        },
+        {
+          "rule": "rename",
+          "observations": [
+            "PRESENT",
+            "UNKNOWN",
+            "UNKNOWN",
+            "PRESENT"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "SUPPORTED_EQUIVALENCE"
+          ],
+          "attribution": "INCONCLUSIVE",
+          "missing": [
+            "B",
+            "C"
+          ],
+          "alternatives": [],
+          "findings": [
+            [
+              "a2e193304b2fe40be31b0bd4746dbc83205b48c01298672e79bf7a64f5f2e34d"
+            ],
+            [],
+            [],
+            [
+              "94ae281612057d852c4542886b804de30b43c32a52721da2aad32b6fe1a59c2f"
+            ]
+          ],
+          "recommendation": "INSUFFICIENT_EVIDENCE",
+          "exception": null
+        }
+      ],
+      "verdict": "BLOCK",
+      "humanReview": "PENDING"
+    },
+    "limitations": [
+      "Detection is conditional on the committed inventory and pinned analysis.",
+      "Rule execution per file and remediation are unproven.",
+      "Trust requires an independent record digest and a trusted collector."
+    ],
+    "id": "a966432c1e06ab8e27bf0f40c24c5797d1306e460cbfa9f4ca9c06f7e6371d36"
+  },
+  "record": {
+    "schema": "scanparity/1",
+    "at": "2026-12-12T21:50:32.650Z",
+    "inputs": {
+      "base": {
+        "repository": "synthetic",
+        "commit": "d6acb2f942cd90bd0ebd7bb213241afbb0b69361",
+        "files": [
+          {
+            "path": "src/before.ts",
+            "mode": "100644",
+            "oid": "d08fc46c1c540c712055aa93f92eb36219288b64",
+            "bytes": 10,
+            "hash": "a9aee89232caecab8cf67ac94089e1ccb4692776767b3dc9345a209fd7daeac4"
+          },
+          {
+            "path": "src/markers.ts",
+            "mode": "100644",
+            "oid": "6ec145df845ba7850ed3e6f74f6c3a5c9eca92aa",
+            "bytes": 74,
+            "hash": "57e7590974257e6602787833d15e61164b32fbd72bb89e2612526c71fd5a8f91"
+          }
+        ],
+        "excluded": [],
+        "fingerprint": "4e715b7ea81d34b70eca8b8ac73886aedfc949d07a1628a5b39b3fc07f847fa3"
+      },
+      "head": {
+        "repository": "synthetic",
+        "commit": "f09fa5d5134bf6b53a06efc65a06ceb8419b4212",
+        "files": [
+          {
+            "path": "src/after.ts",
+            "mode": "100644",
+            "oid": "d08fc46c1c540c712055aa93f92eb36219288b64",
+            "bytes": 10,
+            "hash": "a9aee89232caecab8cf67ac94089e1ccb4692776767b3dc9345a209fd7daeac4"
+          },
+          {
+            "path": "src/markers.ts",
+            "mode": "100644",
+            "oid": "9307a0d1f3dc22df78460b15a1529ad2d5fe2974",
+            "bytes": 50,
+            "hash": "1462783c9b43a6fa63c0d5cdb9fb46cbe992729a554ba47e098c8d6ce73f638a"
+          }
+        ],
+        "excluded": [],
+        "fingerprint": "749d1bfdc8dde46ea25b8ab9df99a53eb8083e520353c83452a899dc0703b34c"
+      },
+      "original": {
+        "adapter": "semgrep-oss/1",
+        "version": "1.189.0",
+        "runtime": "88df9405561fd96e7fd85b5c2e603aeacee2ae977d5f7ae7154237adfcc1186b",
+        "rules": "3cd3beb686b0c3a7ce6acd4412a62c2633e2bda85a68483d1fabcdfcb8018822",
+        "ids": [
+          "source",
+          "analysis",
+          "joint",
+          "multiple",
+          "stable",
+          "rename"
+        ],
+        "metadata": [
+          {
+            "id": "source",
+            "severity": "INFO",
+            "content": "8a15e4502d461450d836feac5d1b90a94e0768c5ca22c35a94a79cb0564c4301"
+          },
+          {
+            "id": "analysis",
+            "severity": "INFO",
+            "content": "5108c774146b27227e7db613a1ad83428540b327d7c863d6a2e1d6ccc0e0b768"
+          },
+          {
+            "id": "joint",
+            "severity": "INFO",
+            "content": "c5be5d67e0d0667c0ed25730c7cd05f4e612251638f3d9d3c34fc3de49705788"
+          },
+          {
+            "id": "multiple",
+            "severity": "INFO",
+            "content": "ef3b8c6d39807aa692436b10da00809e0f5a5be5a71dca69bbdb1c4c11efe227"
+          },
+          {
+            "id": "stable",
+            "severity": "INFO",
+            "content": "04dccd3d31aaf7ae85b56ff05907590b47b8a924dc01e55aba9b807a48ce9af7"
+          },
+          {
+            "id": "rename",
+            "severity": "INFO",
+            "content": "d40614021bee6487c87bf0c2b963ef757c2de519adce8d34c779d801b96ecc12"
+          }
+        ],
+        "arguments": [
+          "scan",
+          "--experimental",
+          "--oss-only",
+          "--json",
+          "--strict",
+          "--time",
+          "--quiet",
+          "--no-rewrite-rule-ids",
+          "--disable-version-check",
+          "--metrics=off",
+          "--no-git-ignore",
+          "--disable-nosem",
+          "--jobs=1",
+          "--timeout=5",
+          "--max-memory=768",
+          "--max-target-bytes=1000000",
+          "--config=../rules.json",
+          "."
+        ],
+        "language": "typescript",
+        "ignore": "none",
+        "network": "local-rules-no-metrics"
+      },
+      "candidate": {
+        "adapter": "semgrep-oss/1",
+        "version": "1.189.0",
+        "runtime": "88df9405561fd96e7fd85b5c2e603aeacee2ae977d5f7ae7154237adfcc1186b",
+        "rules": "8d083a92b56f226bc5fc9c097c635ce6a943aa31936887a4125d0007e01c61b4",
+        "ids": [
+          "source",
+          "analysis",
+          "joint",
+          "multiple",
+          "stable",
+          "rename"
+        ],
+        "metadata": [
+          {
+            "id": "source",
+            "severity": "INFO",
+            "content": "8a15e4502d461450d836feac5d1b90a94e0768c5ca22c35a94a79cb0564c4301"
+          },
+          {
+            "id": "analysis",
+            "severity": "INFO",
+            "content": "35645508243519abded7ab6e6dca1f8f72b18c27e670d9cdf8d7fea3fd11798c"
+          },
+          {
+            "id": "joint",
+            "severity": "INFO",
+            "content": "7dc3efdc2e7967b158c4be97ca635c139d37eb6cc07039bd6384ad7761d645c9"
+          },
+          {
+            "id": "multiple",
+            "severity": "INFO",
+            "content": "69f2fac1b6bfd01f32468721bab7f3e9f899dbb99172ae3361906ce29c97cc1d"
+          },
+          {
+            "id": "stable",
+            "severity": "INFO",
+            "content": "04dccd3d31aaf7ae85b56ff05907590b47b8a924dc01e55aba9b807a48ce9af7"
+          },
+          {
+            "id": "rename",
+            "severity": "INFO",
+            "content": "d40614021bee6487c87bf0c2b963ef757c2de519adce8d34c779d801b96ecc12"
+          }
+        ],
+        "arguments": [
+          "scan",
+          "--experimental",
+          "--oss-only",
+          "--json",
+          "--strict",
+          "--time",
+          "--quiet",
+          "--no-rewrite-rule-ids",
+          "--disable-version-check",
+          "--metrics=off",
+          "--no-git-ignore",
+          "--disable-nosem",
+          "--jobs=1",
+          "--timeout=5",
+          "--max-memory=768",
+          "--max-target-bytes=1000000",
+          "--config=../rules.json",
+          "."
+        ],
+        "language": "typescript",
+        "ignore": "none",
+        "network": "local-rules-no-metrics"
+      },
+      "policy": {
+        "version": 1,
+        "repository": "synthetic",
+        "scope": "src",
+        "exclude": [],
+        "scanner": "semgrep-oss",
+        "versions": [
+          "1.189.0",
+          "1.173.0"
+        ],
+        "original": "3cd3beb686b0c3a7ce6acd4412a62c2633e2bda85a68483d1fabcdfcb8018822",
+        "candidate": "8d083a92b56f226bc5fc9c097c635ce6a943aa31936887a4125d0007e01c61b4",
+        "required": [
+          "source",
+          "analysis",
+          "multiple",
+          "joint",
+          "stable",
+          "rename"
+        ],
+        "track": [
+          "source",
+          "analysis",
+          "multiple",
+          "joint",
+          "stable",
+          "rename"
+        ],
+        "migrations": [],
+        "correspondence": [],
+        "exceptions": [],
+        "completeness": "all-files-and-rules",
+        "source": "committed",
+        "budget": {
+          "executions": 2,
+          "milliseconds": 40000,
+          "repeats": 1
+        }
+      }
+    },
+    "matrix": {
+      "A": [
+        {
+          "execution": "0dd6e046-d046-4023-8236-960acbb7deef",
+          "source": "49b6bd542b07bcc6abad7d41ab44916fb44691ae5511cfd2152090f2991ea736",
+          "environment": "16b3b76c559440d3633db4cfc1b6f11baf262cef7b64740393ad14cf0af9930b",
+          "status": "COMPLETE",
+          "code": 0,
+          "durationMs": 62,
+          "scannerMs": 59,
+          "report": "6ecd21df4b4b1eae817d7c623f02c07814d3a9275696dea53ebedbc3ad46120c",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scanned": [
+            "src/before.ts",
+            "src/markers.ts"
+          ],
+          "skipped": [],
+          "rules": [
+            "analysis",
+            "joint",
+            "multiple",
+            "rename",
+            "source",
+            "stable"
+          ],
+          "diagnostics": [],
+          "findings": [
+            {
+              "rule": "source",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "1b2e4e20ffd4599e56a8d5c8976e42e39341d7fa3178625e42f1709957641ca5",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "joint",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 3,
+                "col": 20,
+                "offset": 41
+              },
+              "end": {
+                "line": 3,
+                "col": 27,
+                "offset": 48
+              },
+              "anchor": "379097ffccabf5773f271b2abc8cd2ffd4d1d4404b2e9f70744c65563d632eee",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "analysis",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 2,
+                "col": 1,
+                "offset": 10
+              },
+              "end": {
+                "line": 2,
+                "col": 11,
+                "offset": 20
+              },
+              "anchor": "58e4f769e9ff03cc22c075e78ef9d52b123b0de4cf9725eb3771c88e3b80aa84",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "rename",
+              "path": "src/before.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "e7fbd91753d697d02ababaa8862b6879d2b53a24b34387d2d32c65ab4584376f",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "stable",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 5,
+                "col": 1,
+                "offset": 64
+              },
+              "end": {
+                "line": 5,
+                "col": 9,
+                "offset": 72
+              },
+              "anchor": "a65054c5addeefe97e5158758401e0acc598815f5eb4a4e266d512e2de7ee9eb",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "multiple",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 4,
+                "col": 1,
+                "offset": 52
+              },
+              "end": {
+                "line": 4,
+                "col": 11,
+                "offset": 62
+              },
+              "anchor": "a35a04eb66f0a2f2bfb3ac789880ceb0e380b4ca4e8f2a6d8f936d4fb8f99350",
+              "native": null,
+              "suppressed": false
+            }
+          ]
+        }
+      ],
+      "B": [
+        {
+          "source": "49b6bd542b07bcc6abad7d41ab44916fb44691ae5511cfd2152090f2991ea736",
+          "environment": "cbb95c8eed4f72859a4bbf802bba89e1374b40a107d9a5b8ae7781451fc4f7a4",
+          "execution": "0b738b0e-a000-492f-bb78-c8890f8ba9e6",
+          "durationMs": 62,
+          "scannerMs": 59,
+          "code": 0,
+          "report": "cd20e4172c838f3610a8edd64bc7e4d9fdc1819b1a34becbce7edafa60bfcd1a",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "diagnostics": [],
+          "status": "COMPLETE",
+          "rules": [
+            "analysis",
+            "joint",
+            "multiple",
+            "rename",
+            "source",
+            "stable"
+          ],
+          "scanned": [
+            "src/before.ts",
+            "src/markers.ts"
+          ],
+          "skipped": [],
+          "findings": [
+            {
+              "rule": "source",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "1b2e4e20ffd4599e56a8d5c8976e42e39341d7fa3178625e42f1709957641ca5",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "joint",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 3,
+                "col": 20,
+                "offset": 41
+              },
+              "end": {
+                "line": 3,
+                "col": 27,
+                "offset": 48
+              },
+              "anchor": "379097ffccabf5773f271b2abc8cd2ffd4d1d4404b2e9f70744c65563d632eee",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "rename",
+              "path": "src/before.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "e7fbd91753d697d02ababaa8862b6879d2b53a24b34387d2d32c65ab4584376f",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "stable",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 5,
+                "col": 1,
+                "offset": 64
+              },
+              "end": {
+                "line": 5,
+                "col": 9,
+                "offset": 72
+              },
+              "anchor": "a65054c5addeefe97e5158758401e0acc598815f5eb4a4e266d512e2de7ee9eb",
+              "native": null,
+              "suppressed": false
+            }
+          ]
+        }
+      ],
+      "C": [
+        {
+          "source": "f463894c61fa2490478676e56f1fac7c59a7d3a71d5e6f19ddd28cb1894d6f6e",
+          "environment": "16b3b76c559440d3633db4cfc1b6f11baf262cef7b64740393ad14cf0af9930b",
+          "execution": "29a1492b-4e2f-4603-b130-b929225c116e",
+          "durationMs": 63,
+          "scannerMs": 61,
+          "code": 0,
+          "report": "bd747a6ba70a40ef9b402e0c0a98700d4aa72c0b4cef2af6072da3039402e110",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "diagnostics": [],
+          "status": "COMPLETE",
+          "rules": [
+            "analysis",
+            "joint",
+            "multiple",
+            "rename",
+            "source",
+            "stable"
+          ],
+          "scanned": [
+            "src/after.ts",
+            "src/markers.ts"
+          ],
+          "skipped": [],
+          "findings": [
+            {
+              "rule": "stable",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 3,
+                "col": 1,
+                "offset": 40
+              },
+              "end": {
+                "line": 3,
+                "col": 9,
+                "offset": 48
+              },
+              "anchor": "a65054c5addeefe97e5158758401e0acc598815f5eb4a4e266d512e2de7ee9eb",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "analysis",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 11,
+                "offset": 10
+              },
+              "anchor": "58e4f769e9ff03cc22c075e78ef9d52b123b0de4cf9725eb3771c88e3b80aa84",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "rename",
+              "path": "src/after.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "e7fbd91753d697d02ababaa8862b6879d2b53a24b34387d2d32c65ab4584376f",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "joint",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 2,
+                "col": 18,
+                "offset": 29
+              },
+              "end": {
+                "line": 2,
+                "col": 25,
+                "offset": 36
+              },
+              "anchor": "379097ffccabf5773f271b2abc8cd2ffd4d1d4404b2e9f70744c65563d632eee",
+              "native": null,
+              "suppressed": false
+            }
+          ]
+        }
+      ],
+      "D": [
+        {
+          "execution": "fc6c167b-c5c0-4a5e-b47e-67c3be7799c2",
+          "source": "f463894c61fa2490478676e56f1fac7c59a7d3a71d5e6f19ddd28cb1894d6f6e",
+          "environment": "cbb95c8eed4f72859a4bbf802bba89e1374b40a107d9a5b8ae7781451fc4f7a4",
+          "status": "COMPLETE",
+          "code": 0,
+          "durationMs": 62,
+          "scannerMs": 60,
+          "report": "96ad7e4e11b60e3f02af1c2ab503723d30042d1a618852aa23837df17c79fc50",
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scanned": [
+            "src/after.ts",
+            "src/markers.ts"
+          ],
+          "skipped": [],
+          "rules": [
+            "analysis",
+            "joint",
+            "multiple",
+            "rename",
+            "source",
+            "stable"
+          ],
+          "diagnostics": [],
+          "findings": [
+            {
+              "rule": "stable",
+              "path": "src/markers.ts",
+              "start": {
+                "line": 3,
+                "col": 1,
+                "offset": 40
+              },
+              "end": {
+                "line": 3,
+                "col": 9,
+                "offset": 48
+              },
+              "anchor": "a65054c5addeefe97e5158758401e0acc598815f5eb4a4e266d512e2de7ee9eb",
+              "native": null,
+              "suppressed": false
+            },
+            {
+              "rule": "rename",
+              "path": "src/after.ts",
+              "start": {
+                "line": 1,
+                "col": 1,
+                "offset": 0
+              },
+              "end": {
+                "line": 1,
+                "col": 9,
+                "offset": 8
+              },
+              "anchor": "e7fbd91753d697d02ababaa8862b6879d2b53a24b34387d2d32c65ab4584376f",
+              "native": null,
+              "suppressed": false
+            }
+          ]
+        }
+      ]
+    },
+    "receipt": null,
+    "decision": {
+      "complete": true,
+      "stability": "CONSISTENT",
+      "regression": "NOT_REQUIRED",
+      "results": [
+        {
+          "rule": "source",
+          "observations": [
+            "PRESENT",
+            "PRESENT",
+            "NOT_REPORTED",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED"
+          ],
+          "attribution": "SOURCE_ASSOCIATED",
+          "missing": [],
+          "alternatives": [],
+          "findings": [
+            [
+              "0bb7fced5c734fbc5cec1f6039ce20f76c0d5476f7348445018dd0089c406e02"
+            ],
+            [
+              "0bb7fced5c734fbc5cec1f6039ce20f76c0d5476f7348445018dd0089c406e02"
+            ],
+            [],
+            []
+          ],
+          "recommendation": "ELIGIBLE_FOR_CLOSURE_REVIEW",
+          "exception": null
+        },
+        {
+          "rule": "analysis",
+          "observations": [
+            "PRESENT",
+            "NOT_REPORTED",
+            "PRESENT",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "SUPPORTED_EQUIVALENCE",
+            "UNMATCHED"
+          ],
+          "attribution": "ANALYSIS_ASSOCIATED",
+          "missing": [],
+          "alternatives": [],
+          "findings": [
+            [
+              "9d8740bc358a3c3da659340b05bfa2efe3dcd7619d3fb633724c6ee12a0cac43"
+            ],
+            [],
+            [
+              "598069a08ca458b9752d42a1d98fc5f8bd54a79e0b24e58ece718c89a254c71d"
+            ],
+            []
+          ],
+          "recommendation": "DETECTION_CHANGE_REVIEW_REQUIRED",
+          "exception": null
+        },
+        {
+          "rule": "multiple",
+          "observations": [
+            "PRESENT",
+            "NOT_REPORTED",
+            "NOT_REPORTED",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "UNMATCHED",
+            "UNMATCHED",
+            "UNMATCHED"
+          ],
+          "attribution": "MULTIPLE_EXPLANATIONS",
+          "missing": [],
+          "alternatives": [
+            "source alone",
+            "analysis alone"
+          ],
+          "findings": [
+            [
+              "d3c988d148d84c4bf866cb522907a36f3347e16b6eb5af6383e702513132d90a"
+            ],
+            [],
+            [],
+            []
+          ],
+          "recommendation": "DETECTION_CHANGE_REVIEW_REQUIRED",
+          "exception": null
+        },
+        {
+          "rule": "joint",
+          "observations": [
+            "PRESENT",
+            "PRESENT",
+            "PRESENT",
+            "NOT_REPORTED"
+          ],
+          "matches": [
+            "EXACT",
+            "EXACT",
+            "SUPPORTED_EQUIVALENCE",
+            "UNMATCHED"
+          ],
+          "attribution": "JOINT_INTERACTION",
+          "missing": [],
+          "alternatives": [],
+          "findings": [
+            [
+              "13f4ae352b603c38a19a94250c6659f9722bc9ef0c0357f40bf2c81d65851a82"
+            ],
+            [
+              "13f4ae352b603c38a19a94250c6659f9722bc9ef0c0357f40bf2c81d65851a82"
+            ],
+            [
+              "b315b5b3d11b3440ff6b2c1640af4138a77c07ccb7dcaf44d1d358afd899e1f7"
+            ],
+            []
+          ],
+          "recommendation": "DETECTION_CHANGE_REVIEW_REQUIRED",
+          "exception": null
+        },
+        {
+          "rule": "stable",
+          "observations": [
+            "PRESENT",
+            "PRESENT",
+            "PRESENT",
+            "PRESENT"
+          ],
+          "matches": [
+            "EXACT",
+            "EXACT",
+            "SUPPORTED_EQUIVALENCE",
+            "SUPPORTED_EQUIVALENCE"
+          ],
+          "attribution": "UNCHANGED",
+          "missing": [],
+          "alternatives": [],
+          "findings": [
+            [
+              "bf06566c220660b162aff76b276347d8abe77748e96bcf485c5ffb61cbb4d4b7"
+            ],
+            [
+              "bf06566c220660b162aff76b276347d8abe77748e96bcf485c5ffb61cbb4d4b7"
+            ],
+            [
+              "523921f4d6fb4d495d619a7c7e7d82ceb7d7c64c795315ad25670dade18fc37e"
+            ],
+            [
+              "523921f4d6fb4d495d619a7c7e7d82ceb7d7c64c795315ad25670dade18fc37e"
+            ]
+          ],
+          "recommendation": "KEEP_OPEN",
+          "exception": null
+        },
+        {
+          "rule": "rename",
+          "observations": [
+            "PRESENT",
+            "PRESENT",
+            "PRESENT",
+            "PRESENT"
+          ],
+          "matches": [
+            "EXACT",
+            "EXACT",
+            "SUPPORTED_EQUIVALENCE",
+            "SUPPORTED_EQUIVALENCE"
+          ],
+          "attribution": "UNCHANGED",
+          "missing": [],
+          "alternatives": [],
+          "findings": [
+            [
+              "a2e193304b2fe40be31b0bd4746dbc83205b48c01298672e79bf7a64f5f2e34d"
+            ],
+            [
+              "a2e193304b2fe40be31b0bd4746dbc83205b48c01298672e79bf7a64f5f2e34d"
+            ],
+            [
+              "94ae281612057d852c4542886b804de30b43c32a52721da2aad32b6fe1a59c2f"
+            ],
+            [
+              "94ae281612057d852c4542886b804de30b43c32a52721da2aad32b6fe1a59c2f"
+            ]
+          ],
+          "recommendation": "KEEP_OPEN",
+          "exception": null
+        }
+      ],
+      "verdict": "BLOCK",
+      "humanReview": "PENDING"
+    },
+    "limitations": [
+      "Detection is conditional on the committed inventory and pinned analysis.",
+      "Rule execution per file and remediation are unproven.",
+      "Trust requires an independent record digest and a trusted collector."
+    ],
+    "id": "6978ef729cec72b5b9189ee944f761655dfa37b43e19166d2a2454740f41b280"
+  },
+  "executions": 2,
+  "reused": 2,
+  "elapsedMs": 126,
+  "context": {
+    "issue": "INCOMPLETE_MATRIX",
+    "allowed": "COLLECT_MISSING",
+    "missing": [
+      "B",
+      "C"
+    ]
+  },
+  "proposal": {
+    "action": "COLLECT_MISSING",
+    "cells": [
+      "B",
+      "C"
+    ]
+  }
+}

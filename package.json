@@ -1,0 +1,78 @@
+{
+  "name": "scanparity",
+  "version": "1.0.0",
+  "description": "Evidence-backed security finding attribution through controlled differential analysis. Distinguish source changes from scanner changes, verify closure obligations, and preserve reproducible security evidence.",
+  "homepage": "https://github.com/vladislavsolodki/scanparity#readme",
+  "bugs": {
+    "url": "https://github.com/vladislavsolodki/scanparity/issues"
+  },
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vladislavsolodki/scanparity.git"
+  },
+  "keywords": [
+    "semgrep",
+    "sast",
+    "security",
+    "evidence",
+    "ci"
+  ],
+  "engines": {
+    "node": "^26.14.0"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "scanparity": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "examples/*.json",
+    "examples/demo.mjs",
+    "examples/run.mjs",
+    "examples/investigate.mjs",
+    "docs/setup.md",
+    "scripts/semgrep.py"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint --max-warnings 0 src tests benchmarks scripts examples",
+    "format": "prettier --check .",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage --reporter=default --reporter=json --outputFile.json=coverage/tests.json && node scripts/coverage.mjs",
+    "complexity": "node scripts/complexity.mjs",
+    "verify": "pnpm format && pnpm typecheck && pnpm lint && pnpm complexity && pnpm build && pnpm coverage && pnpm audit --audit-level high"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@babel/core": "8.1.7",
+    "@babel/eslint-parser": "8.1.7",
+    "@babel/plugin-syntax-typescript": "8.1.5",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-sonarjs": "4.2.3",
+    "fast-check": "4.11.0",
+    "prettier": "3.10.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

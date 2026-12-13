@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.scannerwork/
+.local/
+*.tgz
+*.log
+.env*
+__pycache__/
+.engine/
+/.vscode/settings.json
+/.sonarlint/
+/.npmrc
+/engine/
+/historical/
+/closure.json
+/comparison.json

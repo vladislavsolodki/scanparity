@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "observations": [
+    {
+      "name": "protected CI blocks candidate self-approval",
+      "exit": 2
+    },
+    {
+      "name": "reject wrong base",
+      "exit": 1
+    },
+    {
+      "name": "expected positive control",
+      "exit": 0
+    },
+    {
+      "name": "cross-cell substitution",
+      "exit": 1
+    },
+    {
+      "name": "rehashed evidence without provenance",
+      "exit": 1
+    },
+    {
+      "name": "symlinked policy",
+      "exit": 1
+    }
+  ]
+}

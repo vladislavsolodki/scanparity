@@ -1,0 +1,145 @@
+{
+  "scanner": "1.189.0",
+  "node": "v26.15.0",
+  "executions": 36,
+  "measurements": {
+    "endpoints": {
+      "executions": 2,
+      "reused": 0,
+      "scannerMs": 120,
+      "overheadMs": 456,
+      "totalMs": 576,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 6,
+      "unavailableRule": 0
+    },
+    "full": {
+      "executions": 4,
+      "reused": 0,
+      "scannerMs": 249,
+      "overheadMs": 444,
+      "totalMs": 693,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "adaptive": {
+      "executions": 2,
+      "reused": 2,
+      "scannerMs": 123,
+      "overheadMs": 442,
+      "totalMs": 565,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "repeats": {
+      "executions": 8,
+      "reused": 0,
+      "scannerMs": 492,
+      "overheadMs": 450,
+      "totalMs": 942,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "sameFull": {
+      "executions": 4,
+      "reused": 0,
+      "scannerMs": 248,
+      "overheadMs": 445,
+      "totalMs": 693,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "sameAdaptive": {
+      "executions": 2,
+      "reused": 2,
+      "scannerMs": 124,
+      "overheadMs": 443,
+      "totalMs": 567,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "limited": {
+      "executions": 2,
+      "reused": 0,
+      "scannerMs": 126,
+      "overheadMs": 443,
+      "totalMs": 569,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 6,
+      "unavailableRule": 0
+    },
+    "missingRule": {
+      "executions": 2,
+      "reused": 0,
+      "scannerMs": 124,
+      "overheadMs": 448,
+      "totalMs": 572,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 6,
+      "unavailableRule": 1
+    },
+    "receipt": {
+      "executions": 4,
+      "reused": 0,
+      "scannerMs": 250,
+      "overheadMs": 443,
+      "totalMs": 693,
+      "verdict": "REVIEW",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "duplicate": {
+      "executions": 4,
+      "reused": 0,
+      "scannerMs": 246,
+      "overheadMs": 447,
+      "totalMs": 693,
+      "verdict": "BLOCK",
+      "ambiguous": 1,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    },
+    "public": {
+      "executions": 2,
+      "reused": 2,
+      "scannerMs": 130,
+      "overheadMs": 444,
+      "totalMs": 574,
+      "verdict": "BLOCK",
+      "ambiguous": 0,
+      "inconclusive": 0,
+      "unavailableRule": 0
+    }
+  },
+  "primary": {
+    "correct": 6,
+    "incorrect": 0,
+    "wrongClosure": 0,
+    "wrongPatterns": 0,
+    "agreement": 6
+  },
+  "correspondence": [
+    [
+      "stable",
+      true
+    ],
+    [
+      "rename",
+      true
+    ]
+  ]
+}

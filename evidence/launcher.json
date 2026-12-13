@@ -1,0 +1,77 @@
+{
+  "version": "1.173.0",
+  "observations": {
+    "A": {
+      "findings": 6,
+      "scanned": [
+        "src/before.ts",
+        "src/markers.ts"
+      ],
+      "rules": [
+        "analysis",
+        "joint",
+        "multiple",
+        "rename",
+        "source",
+        "stable"
+      ],
+      "diagnostics": [],
+      "normalizedDigest": "0894ea0d72a289df97ce84a3c533c48109c7c8356ce2ad1ef3cadd6611f4dd5c",
+      "equal": true
+    },
+    "B": {
+      "findings": 4,
+      "scanned": [
+        "src/before.ts",
+        "src/markers.ts"
+      ],
+      "rules": [
+        "analysis",
+        "joint",
+        "multiple",
+        "rename",
+        "source",
+        "stable"
+      ],
+      "diagnostics": [],
+      "normalizedDigest": "3242ba6bd90ea765b8b5f284ab2585ae40093c64890cfb0beae7b3ba73e2893b",
+      "equal": true
+    },
+    "C": {
+      "findings": 4,
+      "scanned": [
+        "src/after.ts",
+        "src/markers.ts"
+      ],
+      "rules": [
+        "analysis",
+        "joint",
+        "multiple",
+        "rename",
+        "source",
+        "stable"
+      ],
+      "diagnostics": [],
+      "normalizedDigest": "3d99adb2b485ccc1e2a770b2154a9411da48f2a65551943036ef8c06416ff080",
+      "equal": true
+    },
+    "D": {
+      "findings": 2,
+      "scanned": [
+        "src/after.ts",
+        "src/markers.ts"
+      ],
+      "rules": [
+        "analysis",
+        "joint",
+        "multiple",
+        "rename",
+        "source",
+        "stable"
+      ],
+      "diagnostics": [],
+      "normalizedDigest": "84f75fa8a982fbc8ccdccb1f8fd46efb45f6e1d915e7360999d3a0343541f750",
+      "equal": true
+    }
+  }
+}

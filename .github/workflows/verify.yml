@@ -1,0 +1,70 @@
+name: Verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Package and evidence checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.0"
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: "12.29.0"
+      - run: pnpm install --frozen-lockfile --ignore-scripts --strict-peer-dependencies
+      - name: Check provisioning and extract both approved wheels
+        run: |
+          python3 scripts/test_semgrep.py
+          python3 scripts/semgrep.py --version 1.173.0 --extract-approved-wheel "$RUNNER_TEMP/historical"
+          echo "SEMGREP_HISTORICAL=$RUNNER_TEMP/historical/semgrep-core" >> "$GITHUB_ENV"
+          python3 scripts/semgrep.py --extract-approved-wheel "$RUNNER_TEMP/engine"
+          echo "SEMGREP_BIN=$RUNNER_TEMP/engine/semgrep-core" >> "$GITHUB_ENV"
+      - run: pnpm verify
+      - name: Check CLI trust boundaries and replay the retained evidence
+        run: |
+          node scripts/review.mjs > coverage/review.json
+          cmp evidence/review.json coverage/review.json
+          node scripts/check-engines.mjs --check
+          node benchmarks/table.mjs
+          git diff --exit-code -- docs/results.md evidence/summary.json
+      - name: Check reproducible package and clean consumer
+        run: python3 scripts/release.py ci --extract-approved-wheels > coverage/package.json
+      - name: Collect native comparisons and validate the saved proposal
+        run: |
+          node scripts/check-engines.mjs
+          cp evidence/cross-version.json evidence/agent-check.json coverage/
+      - name: Run controlled benchmark
+        run: |
+          node benchmarks/run.mjs
+          node benchmarks/table.mjs
+          cp evidence/benchmark.json evidence/summary.json coverage/
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: local-validation
+          if-no-files-found: error
+          path: |
+            coverage/lcov.info
+            coverage/coverage-summary.json
+            coverage/tests.json
+            coverage/review.json
+            coverage/package.json
+            coverage/cross-version.json
+            coverage/agent-check.json
+            coverage/benchmark.json
+            coverage/summary.json
+          retention-days: 7

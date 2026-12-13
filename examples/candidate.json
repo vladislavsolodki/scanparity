@@ -1,0 +1,53 @@
+{
+  "rules": [
+    {
+      "id": "source",
+      "languages": ["typescript"],
+      "severity": "INFO",
+      "message": "Synthetic marker",
+      "pattern": "source()"
+    },
+    {
+      "id": "analysis",
+      "languages": ["typescript"],
+      "severity": "INFO",
+      "message": "Synthetic marker",
+      "pattern": "alternateanalysis()"
+    },
+    {
+      "id": "joint",
+      "languages": ["typescript"],
+      "severity": "INFO",
+      "message": "Synthetic marker",
+      "patterns": [
+        {
+          "pattern": "joint()"
+        },
+        {
+          "pattern-inside": "function start() { ... }"
+        }
+      ]
+    },
+    {
+      "id": "multiple",
+      "languages": ["typescript"],
+      "severity": "INFO",
+      "message": "Synthetic marker",
+      "pattern": "alternatemultiple()"
+    },
+    {
+      "id": "stable",
+      "languages": ["typescript"],
+      "severity": "INFO",
+      "message": "Synthetic marker",
+      "pattern": "stable()"
+    },
+    {
+      "id": "rename",
+      "languages": ["typescript"],
+      "severity": "INFO",
+      "message": "Synthetic marker",
+      "pattern": "rename()"
+    }
+  ]
+}

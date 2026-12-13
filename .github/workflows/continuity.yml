@@ -1,0 +1,53 @@
+name: Continuity example
+on:
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: Full commit ID to read from this public repository
+        type: string
+        required: true
+concurrency:
+  group: ${{ github.workflow }}-${{ github.sha }}-${{ inputs.candidate }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  compare:
+    name: Trusted closure review
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      BASE_SHA: ${{ github.sha }}
+      HEAD_SHA: ${{ inputs.candidate }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.0"
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: "12.29.0"
+      - run: pnpm install --frozen-lockfile --ignore-scripts --strict-peer-dependencies
+      - name: Extract reviewed Semgrep wheel
+        run: |
+          python3 scripts/semgrep.py --extract-approved-wheel "$RUNNER_TEMP/engine"
+          echo "SEMGREP_BIN=$RUNNER_TEMP/engine/semgrep-core" >> "$GITHUB_ENV"
+      - name: Build trusted engine
+        run: pnpm build
+      - name: Read candidate objects without a checkout
+        run: |
+          [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git -c core.hooksPath=/dev/null fetch --no-tags --no-recurse-submodules --depth=1 origin "$HEAD_SHA"
+      - name: Enforce protected policy
+        run: RECORD="$RUNNER_TEMP/closure.json" bash scripts/ci.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: closure-record
+          path: ${{ runner.temp }}/closure.json
+          if-no-files-found: error
+          retention-days: 14

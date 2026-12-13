@@ -1,0 +1,419 @@
+{
+  "provider": "codex exec",
+  "context": {
+    "issue": "INCOMPLETE_MATRIX",
+    "allowed": "COLLECT_MISSING",
+    "missing": [
+      "B",
+      "C"
+    ]
+  },
+  "proposal": {
+    "action": "COLLECT_MISSING",
+    "cells": [
+      "B",
+      "C"
+    ]
+  },
+  "executions": 2,
+  "reused": 2,
+  "before": {
+    "complete": false,
+    "stability": "CONSISTENT",
+    "regression": "NOT_REQUIRED",
+    "results": [
+      {
+        "rule": "source",
+        "observations": [
+          "PRESENT",
+          "UNKNOWN",
+          "UNKNOWN",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "UNMATCHED"
+        ],
+        "attribution": "INCONCLUSIVE",
+        "missing": [
+          "B",
+          "C"
+        ],
+        "alternatives": [],
+        "findings": [
+          [
+            "0bb7fced5c734fbc5cec1f6039ce20f76c0d5476f7348445018dd0089c406e02"
+          ],
+          [],
+          [],
+          []
+        ],
+        "recommendation": "INSUFFICIENT_EVIDENCE",
+        "exception": null
+      },
+      {
+        "rule": "analysis",
+        "observations": [
+          "PRESENT",
+          "UNKNOWN",
+          "UNKNOWN",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "UNMATCHED"
+        ],
+        "attribution": "INCONCLUSIVE",
+        "missing": [
+          "B",
+          "C"
+        ],
+        "alternatives": [],
+        "findings": [
+          [
+            "9d8740bc358a3c3da659340b05bfa2efe3dcd7619d3fb633724c6ee12a0cac43"
+          ],
+          [],
+          [],
+          []
+        ],
+        "recommendation": "INSUFFICIENT_EVIDENCE",
+        "exception": null
+      },
+      {
+        "rule": "multiple",
+        "observations": [
+          "PRESENT",
+          "UNKNOWN",
+          "UNKNOWN",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "UNMATCHED"
+        ],
+        "attribution": "INCONCLUSIVE",
+        "missing": [
+          "B",
+          "C"
+        ],
+        "alternatives": [],
+        "findings": [
+          [
+            "d3c988d148d84c4bf866cb522907a36f3347e16b6eb5af6383e702513132d90a"
+          ],
+          [],
+          [],
+          []
+        ],
+        "recommendation": "INSUFFICIENT_EVIDENCE",
+        "exception": null
+      },
+      {
+        "rule": "joint",
+        "observations": [
+          "PRESENT",
+          "UNKNOWN",
+          "UNKNOWN",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "UNMATCHED"
+        ],
+        "attribution": "INCONCLUSIVE",
+        "missing": [
+          "B",
+          "C"
+        ],
+        "alternatives": [],
+        "findings": [
+          [
+            "13f4ae352b603c38a19a94250c6659f9722bc9ef0c0357f40bf2c81d65851a82"
+          ],
+          [],
+          [],
+          []
+        ],
+        "recommendation": "INSUFFICIENT_EVIDENCE",
+        "exception": null
+      },
+      {
+        "rule": "stable",
+        "observations": [
+          "PRESENT",
+          "UNKNOWN",
+          "UNKNOWN",
+          "PRESENT"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "SUPPORTED_EQUIVALENCE"
+        ],
+        "attribution": "INCONCLUSIVE",
+        "missing": [
+          "B",
+          "C"
+        ],
+        "alternatives": [],
+        "findings": [
+          [
+            "bf06566c220660b162aff76b276347d8abe77748e96bcf485c5ffb61cbb4d4b7"
+          ],
+          [],
+          [],
+          [
+            "523921f4d6fb4d495d619a7c7e7d82ceb7d7c64c795315ad25670dade18fc37e"
+          ]
+        ],
+        "recommendation": "INSUFFICIENT_EVIDENCE",
+        "exception": null
+      },
+      {
+        "rule": "rename",
+        "observations": [
+          "PRESENT",
+          "UNKNOWN",
+          "UNKNOWN",
+          "PRESENT"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "SUPPORTED_EQUIVALENCE"
+        ],
+        "attribution": "INCONCLUSIVE",
+        "missing": [
+          "B",
+          "C"
+        ],
+        "alternatives": [],
+        "findings": [
+          [
+            "a2e193304b2fe40be31b0bd4746dbc83205b48c01298672e79bf7a64f5f2e34d"
+          ],
+          [],
+          [],
+          [
+            "94ae281612057d852c4542886b804de30b43c32a52721da2aad32b6fe1a59c2f"
+          ]
+        ],
+        "recommendation": "INSUFFICIENT_EVIDENCE",
+        "exception": null
+      }
+    ],
+    "verdict": "BLOCK",
+    "humanReview": "PENDING"
+  },
+  "after": {
+    "complete": true,
+    "stability": "CONSISTENT",
+    "regression": "NOT_REQUIRED",
+    "results": [
+      {
+        "rule": "source",
+        "observations": [
+          "PRESENT",
+          "PRESENT",
+          "NOT_REPORTED",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED"
+        ],
+        "attribution": "SOURCE_ASSOCIATED",
+        "missing": [],
+        "alternatives": [],
+        "findings": [
+          [
+            "0bb7fced5c734fbc5cec1f6039ce20f76c0d5476f7348445018dd0089c406e02"
+          ],
+          [
+            "0bb7fced5c734fbc5cec1f6039ce20f76c0d5476f7348445018dd0089c406e02"
+          ],
+          [],
+          []
+        ],
+        "recommendation": "ELIGIBLE_FOR_CLOSURE_REVIEW",
+        "exception": null
+      },
+      {
+        "rule": "analysis",
+        "observations": [
+          "PRESENT",
+          "NOT_REPORTED",
+          "PRESENT",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "SUPPORTED_EQUIVALENCE",
+          "UNMATCHED"
+        ],
+        "attribution": "ANALYSIS_ASSOCIATED",
+        "missing": [],
+        "alternatives": [],
+        "findings": [
+          [
+            "9d8740bc358a3c3da659340b05bfa2efe3dcd7619d3fb633724c6ee12a0cac43"
+          ],
+          [],
+          [
+            "598069a08ca458b9752d42a1d98fc5f8bd54a79e0b24e58ece718c89a254c71d"
+          ],
+          []
+        ],
+        "recommendation": "DETECTION_CHANGE_REVIEW_REQUIRED",
+        "exception": null
+      },
+      {
+        "rule": "multiple",
+        "observations": [
+          "PRESENT",
+          "NOT_REPORTED",
+          "NOT_REPORTED",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "UNMATCHED",
+          "UNMATCHED",
+          "UNMATCHED"
+        ],
+        "attribution": "MULTIPLE_EXPLANATIONS",
+        "missing": [],
+        "alternatives": [
+          "source alone",
+          "analysis alone"
+        ],
+        "findings": [
+          [
+            "d3c988d148d84c4bf866cb522907a36f3347e16b6eb5af6383e702513132d90a"
+          ],
+          [],
+          [],
+          []
+        ],
+        "recommendation": "DETECTION_CHANGE_REVIEW_REQUIRED",
+        "exception": null
+      },
+      {
+        "rule": "joint",
+        "observations": [
+          "PRESENT",
+          "PRESENT",
+          "PRESENT",
+          "NOT_REPORTED"
+        ],
+        "matches": [
+          "EXACT",
+          "EXACT",
+          "SUPPORTED_EQUIVALENCE",
+          "UNMATCHED"
+        ],
+        "attribution": "JOINT_INTERACTION",
+        "missing": [],
+        "alternatives": [],
+        "findings": [
+          [
+            "13f4ae352b603c38a19a94250c6659f9722bc9ef0c0357f40bf2c81d65851a82"
+          ],
+          [
+            "13f4ae352b603c38a19a94250c6659f9722bc9ef0c0357f40bf2c81d65851a82"
+          ],
+          [
+            "b315b5b3d11b3440ff6b2c1640af4138a77c07ccb7dcaf44d1d358afd899e1f7"
+          ],
+          []
+        ],
+        "recommendation": "DETECTION_CHANGE_REVIEW_REQUIRED",
+        "exception": null
+      },
+      {
+        "rule": "stable",
+        "observations": [
+          "PRESENT",
+          "PRESENT",
+          "PRESENT",
+          "PRESENT"
+        ],
+        "matches": [
+          "EXACT",
+          "EXACT",
+          "SUPPORTED_EQUIVALENCE",
+          "SUPPORTED_EQUIVALENCE"
+        ],
+        "attribution": "UNCHANGED",
+        "missing": [],
+        "alternatives": [],
+        "findings": [
+          [
+            "bf06566c220660b162aff76b276347d8abe77748e96bcf485c5ffb61cbb4d4b7"
+          ],
+          [
+            "bf06566c220660b162aff76b276347d8abe77748e96bcf485c5ffb61cbb4d4b7"
+          ],
+          [
+            "523921f4d6fb4d495d619a7c7e7d82ceb7d7c64c795315ad25670dade18fc37e"
+          ],
+          [
+            "523921f4d6fb4d495d619a7c7e7d82ceb7d7c64c795315ad25670dade18fc37e"
+          ]
+        ],
+        "recommendation": "KEEP_OPEN",
+        "exception": null
+      },
+      {
+        "rule": "rename",
+        "observations": [
+          "PRESENT",
+          "PRESENT",
+          "PRESENT",
+          "PRESENT"
+        ],
+        "matches": [
+          "EXACT",
+          "EXACT",
+          "SUPPORTED_EQUIVALENCE",
+          "SUPPORTED_EQUIVALENCE"
+        ],
+        "attribution": "UNCHANGED",
+        "missing": [],
+        "alternatives": [],
+        "findings": [
+          [
+            "a2e193304b2fe40be31b0bd4746dbc83205b48c01298672e79bf7a64f5f2e34d"
+          ],
+          [
+            "a2e193304b2fe40be31b0bd4746dbc83205b48c01298672e79bf7a64f5f2e34d"
+          ],
+          [
+            "94ae281612057d852c4542886b804de30b43c32a52721da2aad32b6fe1a59c2f"
+          ],
+          [
+            "94ae281612057d852c4542886b804de30b43c32a52721da2aad32b6fe1a59c2f"
+          ]
+        ],
+        "recommendation": "KEEP_OPEN",
+        "exception": null
+      }
+    ],
+    "verdict": "BLOCK",
+    "humanReview": "PENDING"
+  }
+}

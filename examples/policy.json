@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "repository": "synthetic",
+  "scope": "src",
+  "exclude": [],
+  "scanner": "semgrep-oss",
+  "versions": ["1.189.0", "1.173.0"],
+  "original": "3cd3beb686b0c3a7ce6acd4412a62c2633e2bda85a68483d1fabcdfcb8018822",
+  "candidate": "8d083a92b56f226bc5fc9c097c635ce6a943aa31936887a4125d0007e01c61b4",
+  "required": ["source", "analysis", "multiple", "joint", "stable", "rename"],
+  "track": ["source", "analysis", "multiple", "joint", "stable", "rename"],
+  "migrations": [],
+  "correspondence": [],
+  "exceptions": [],
+  "completeness": "all-files-and-rules",
+  "source": "committed",
+  "budget": {
+    "executions": 4,
+    "milliseconds": 40000,
+    "repeats": 1
+  }
+}
