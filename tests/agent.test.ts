@@ -1,6 +1,6 @@
 import { it, expect } from "vitest";
 import { fixture } from "../examples/demo.mjs";
-import { at, example, inputs, matrix, scanner } from "./helpers.js";
+import { at, example, inputs, matrix, policyForScanner, scanner } from "./helpers.js";
 import { authorize, investigate, task } from "../src/agent.js";
 import { compare } from "../src/compare.js";
 import { createRecord } from "../src/record.js";
@@ -26,7 +26,7 @@ it("rejects extra actions, weakened scope, repeated targets and unsolicited appr
 it("uses a deterministic proposer with genuine A/D then B/C Semgrep evidence", async () => {
   const f = fixture();
   try {
-    const policy = example("policy");
+    const policy = await policyForScanner();
     policy.budget.executions = 2;
     const request = {
       repository: f.root,

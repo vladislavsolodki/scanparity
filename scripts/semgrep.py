@@ -13,6 +13,12 @@ import zipfile
 
 # Official manylinux_2_34_x86_64 wheels, wheel SHA-256, native manifest SHA-256.
 WHEELS = {
+    "1.190.0": (
+        "https://files.pythonhosted.org/packages/3f/42/7f8434f18c4a915ef59b444d074ad8a57cbec65d45df284f21654f94789d/"
+        "semgrep-1.190.0-cp310.cp311.cp312.cp313.cp314.cp315.py310.py311.py312.py313.py314.py315-none-manylinux_2_34_x86_64.whl",
+        "6a93bd55b979c9bbb9297bc30d6df287e38ddb77fc4102ea03247075d751cadb",
+        "f27291b10528657ed15b5bfe7b077474c1281db971318d78acad3a7a7ffa3764",
+    ),
     "1.189.0": (
         "https://files.pythonhosted.org/packages/0b/79/02f1fcff3b474a5f46d3502f51c894bf4f1d99e401061474b0bf4cb723f0/"
         "semgrep-1.189.0-cp310.cp311.cp312.cp313.cp314.cp315.py310.py311.py312.py313.py314.py315-none-manylinux_2_34_x86_64.whl",

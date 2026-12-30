@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { commit, digest, hash, id, relativePath, requireThat, unique } from "./identity.js";
 
-export const scannerVersion = z.enum(["1.173.0", "1.189.0"]);
+export const scannerVersion = z.enum(["1.173.0", "1.189.0", "1.190.0"]);
 const pattern = z.string().min(1).max(8192);
 const clause = z.union([
   z.strictObject({ pattern }),

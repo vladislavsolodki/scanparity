@@ -4,7 +4,7 @@ import { writeFileSync, symlinkSync, readFileSync } from "node:fs";
 import { commandLine, readJson } from "../src/command.js";
 import { fixture } from "../examples/demo.mjs";
 import { temporary } from "../src/process.js";
-import { example, scanner } from "./helpers.js";
+import { example, policyForScanner, scanner } from "./helpers.js";
 import { digest } from "../src/identity.js";
 import { prepare } from "../src/compare.js";
 
@@ -113,7 +113,7 @@ it("collects, explains, replays and revalidates a CLI record then detects change
   const f = fixture();
   try {
     const name = join(f.root, "result.json"),
-      policy = example("policy");
+      policy = await policyForScanner();
     const input = join(f.root, "policy.json"),
       proposal = join(f.root, "next.json");
     policy.track = ["source"];

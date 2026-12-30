@@ -6,13 +6,18 @@ import { digest, sha } from "../src/identity.js";
 import type { Source } from "../src/snapshot.js";
 import type { Inputs, Matrix } from "../src/experiment.js";
 import { emptyRun } from "../src/semgrep.js";
-import { args } from "../src/environment.js";
+import { args, environment } from "../src/environment.js";
 import type { Environment, Finding, Run } from "../src/analysis.js";
 export const scanner = process.env.SEMGREP_BIN ?? join(homedir(), ".local/bin/semgrep");
 export const example = (name: string) =>
   JSON.parse(readFileSync("examples/" + name + ".json", "utf8"));
 export const policy = policySchema.parse(example("policy"));
 export const rules = parseRules(example("original"), policy.original);
+
+export async function policyForScanner() {
+  const { identity } = await environment(scanner, rules);
+  return { ...structuredClone(policy), versions: [identity.version] };
+}
 
 export function source(path = "src/a.ts", body = "source()", revision = "a"): Source {
   const files = [

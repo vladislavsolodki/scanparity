@@ -11,7 +11,7 @@ import zipfile
 import semgrep
 
 
-VERSION = "1.189.0"
+VERSION = "1.190.0"
 PREFIX = "semgrep-" + VERSION + ".data/purelib/semgrep/bin/"
 
 

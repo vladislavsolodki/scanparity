@@ -145,15 +145,18 @@ it("checks native Semgrep identities and ignores a Python launcher when resolvin
     symlinkSync(alternate, join(layout, "semgrep-core"));
     await expect(environment(shim, rules)).rejects.toThrow("Unsafe native engine path");
     await expect(runtime(join(dir, "path:entry/semgrep-core"))).rejects.toThrow("Unsafe");
-    expect(isolated(real.executable, dir)).toEqual({
+    expect(isolated(real.executable, dir, "1.190.0")).toEqual({
       PATH: "/usr/bin",
       HOME: dir,
       TMPDIR: dir,
       LANG: "C.UTF-8",
-      LD_LIBRARY_PATH: expect.stringMatching(/[/]libs$/u),
       SEMGREP_ENABLE_VERSION_CHECK: "0",
       SEMGREP_SEND_METRICS: "off",
     });
+    expect(isolated(real.executable, dir, "1.189.0")).toHaveProperty(
+      "LD_LIBRARY_PATH",
+      expect.stringMatching(/[/]libs$/u),
+    );
     const wrong = join(bin, "semgrep-core");
     writeFileSync(wrong, "changed");
     const libs = join(bin, "libs");

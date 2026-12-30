@@ -87,7 +87,7 @@ async function scan(
       const result = await execute(analysis.executable, args, {
         cwd,
         argv0: "osemgrep",
-        env: isolated(analysis.executable, dir),
+        env: isolated(analysis.executable, dir, analysis.identity.version),
         timeout: remaining,
         signal,
       });

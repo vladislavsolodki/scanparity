@@ -4,7 +4,7 @@ import { lstat, readdir, realpath } from "node:fs/promises";
 import { basename, dirname, join } from "node:path";
 import { lexical, digest, requireThat } from "./identity.js";
 import { execute, temporary } from "./process.js";
-import { environmentSchema, type Analysis } from "./analysis.js";
+import { environmentSchema, type Analysis, type Environment } from "./analysis.js";
 import type { Rules } from "./policy.js";
 
 export const args = [
@@ -28,10 +28,11 @@ export const args = [
   ".",
 ];
 
-export function isolated(executable: string, dir: string) {
+export function isolated(executable: string, dir: string, version: Environment["version"]) {
   return {
     PATH: "/usr/bin",
-    LD_LIBRARY_PATH: join(dirname(executable), "libs"),
+    // The current wheel has a native runpath. Children such as uname use host libraries.
+    ...(version === "1.190.0" ? {} : { LD_LIBRARY_PATH: join(dirname(executable), "libs") }),
     HOME: dir,
     TMPDIR: dir,
     LANG: "C.UTF-8",
@@ -49,9 +50,10 @@ async function fileDigest(file: string) {
 }
 // SHA-256 of the native executable and sorted library manifest from each
 // reviewed x86-64 manylinux wheel. No Python entrypoint or registry resolution.
-const engines = new Map([
+const engines = new Map<string, Environment["version"]>([
   ["ef268c6326eb1249517ff50138683f58fde9ab73add12a6fd024ced79724194f", "1.173.0"],
   ["88df9405561fd96e7fd85b5c2e603aeacee2ae977d5f7ae7154237adfcc1186b", "1.189.0"],
+  ["f27291b10528657ed15b5bfe7b077474c1281db971318d78acad3a7a7ffa3764", "1.190.0"],
 ]);
 async function core(path: string) {
   const supplied = await realpath(path);
@@ -105,7 +107,7 @@ export async function environment(
     execute(executable, ["scan", "--experimental", "--version"], {
       argv0: "osemgrep",
       cwd: dir,
-      env: isolated(executable, dir),
+      env: isolated(executable, dir, expected),
       timeout: 10000,
       signal,
     }),
